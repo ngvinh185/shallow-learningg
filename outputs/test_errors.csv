@@ -1,0 +1,70 @@
+﻿text,true,predict,probability,result
+giá phòng hơi chát so với mặt bằng chung mà tiện ích chẳng có mấy .,Negative,Positive,0.7242,SAI
+anh chu khách sạn thieu xe may gia cuc re va tot,Positive,Positive,0.8947,ĐÚNG
+ho boi tran bo xai nghe loc dien phan khong bi mui clo,Positive,Negative,0.9082,SAI
+nước uống đóng chai miễn phí được bổ sung hàng ngày đầy đủ .,Positive,Positive,0.8930,ĐÚNG
+phong an sang mo cua tu 6h30 den 9h30 sang,Positive,Positive,0.5819,ĐÚNG
+"ghế sofa bọc da bị bong tróc , nhìn rất mất thẩm mỹ .",Negative,Negative,0.5151,ĐÚNG
+khach san tinh them phi an hien ma khong bao truoc,Negative,Negative,0.8075,ĐÚNG
+"nước máy có dấu hiệu bị đục nhẹ , không an tâm khi dùng để sinh hoạt cá nhân .",Negative,Negative,0.8945,ĐÚNG
+khách sạn cho nuôi thú cưng nên rất mất vệ sinh và ồn ào .,Negative,Negative,0.7886,ĐÚNG
+do an buffet sang nguoi lanh khong hop vi,Negative,Negative,0.8308,ĐÚNG
+khong gian sang trong thiet ke mang phong cach chau au,Positive,Negative,0.5840,SAI
+goi dem em ai ngu mot mach toi sang khong moi lung,Positive,Positive,0.8782,ĐÚNG
+"bánh mì cũ và khô , ăn vào có cảm giác như để từ hôm trước .",Negative,Negative,0.8658,ĐÚNG
+nhân viên thay pin điều khiển tivi ngay trong lần đầu tiếp nhận yêu cầu .,Positive,Negative,0.6669,SAI
+toi rat hai long va se gioi thieu cho ban be den o .,Positive,Negative,0.7103,SAI
+hệ thống thông gió phòng tắm hoạt động êm và không để hơi ẩm đọng lâu .,Positive,Negative,0.7666,SAI
+biển chỉ dẫn thoát hiểm bị che bởi xe đẩy vệ sinh .,Negative,Positive,0.9094,SAI
+chất lượng hoàn toàn vượt ngoài mong đợi so với số tiền chi trả .,Positive,Positive,0.8871,ĐÚNG
+"từ cửa sổ có thể nhìn thấy dòng sông và cầu lên đèn , buổi tối rất đẹp .",Positive,Negative,0.5691,SAI
+"phòng được hút bụi kỹ ở các góc khuất , sàn nhà không còn tóc hay bụi nhỏ .",Positive,Negative,0.9362,SAI
+áo sơ mi nhận về có vệt cháy nhẹ ở cổ tay sau khi sử dụng dịch vụ ủi .,Negative,Negative,0.8647,ĐÚNG
+khách sạn cung cấp dép đi trong nhà có kích cỡ phù hợp cho từng khách .,Positive,Positive,0.6576,ĐÚNG
+"nước ép được pha quá ngọt , khu vực đồ uống không có lựa chọn ít đường .",Negative,Negative,0.8561,ĐÚNG
+wifi khoe choi game load phim 4k thoải mai,Positive,Positive,0.6156,ĐÚNG
+trải nghiệm 5 sao đỉnh cao sẽ quay lại vào dịp hè tới,Positive,Negative,0.7914,SAI
+khoa cua phong rat mong manh tao cam giac khong an toan,Negative,Positive,0.9321,SAI
+độ cao giường phù hợp nên người lớn tuổi lên xuống không quá khó khăn .,Positive,Negative,0.9476,SAI
+khach san nam ngay mat tien de tim va bat xe,Positive,Negative,0.7386,SAI
+mình hài lòng vì nhân viên luôn giữ thái độ tôn trọng và chuyên nghiệp .,Positive,Positive,0.6403,ĐÚNG
+"phòng nghỉ giống hệt như ảnh quảng cáo , không bị làm màu lừa khách .",Positive,Positive,0.7789,ĐÚNG
+gia đình đi đông nhưng khách sạn cấp ít thẻ từ ra vào rất bất tiện .,Negative,Negative,0.8953,ĐÚNG
+"vị trí gần khu văn phòng , sáng đi họp không phải lo kẹt xe quá lâu .",Positive,Negative,0.9467,SAI
+khach san tang qua luu niem handmade khi khach checkout,Positive,Negative,0.5026,SAI
+be boi nuoc am di vao mua dong rat thich,Positive,Positive,0.5131,ĐÚNG
+sảnh thường xuyên có vali chắn lối đi và không ai sắp xếp lại .,Negative,Negative,0.5211,ĐÚNG
+"làn ra vào bãi xe tách biệt , xe đi vào và đi ra không phải tránh nhau .",Positive,Negative,0.9505,SAI
+"cửa sổ kính hai lớp hạn chế tiếng xe bên ngoài , ban đêm phòng khá tĩnh lặng .",Positive,Negative,0.9414,SAI
+"quy trình trả phòng được kiểm tra minh bạch , hóa đơn gửi qua email ngay sau đó .",Positive,Negative,0.5189,SAI
+đồ uống giao lên phòng bị đổ ra túi giấy và làm ướt đồ cá nhân .,Negative,Positive,0.8940,SAI
+"minh kha hai long vi rem cua day, ngu sang khong bi choi, ngoai ra hanh ly duoc giu mien phi sau gio tra phong.",Positive,Negative,0.8332,SAI
+tat ca deu hoan hao khong co diem che,Positive,Positive,0.7393,ĐÚNG
+nhân viên không hỏi về dị ứng trước khi mang món có thành phần dễ gây dị ứng .,Negative,Negative,0.8089,ĐÚNG
+"nhân viên hỗ trợ dắt xe ra khi bãi đông , không phải tự xoay sở giữa nhiều xe .",Positive,Positive,0.8882,ĐÚNG
+khong khi trong an sang thoang mat va sach se,Positive,Negative,0.5808,SAI
+"vách kính tắm thiết kế hở , nước xịt bắn lênh láng ra ngoài .",Negative,Positive,0.8059,SAI
+gia phong qua hop ly so voi chat luong dich vu,Positive,Negative,0.9345,SAI
+khách sạn view dep nhat khu nay roi,Positive,Negative,0.9164,SAI
+"phòng có mùi thơm nhẹ vừa phải , không bị lạm dụng nước xịt phòng .",Positive,Positive,0.8207,ĐÚNG
+"mọi thứ hoàn hảo , giá tiền quá hời cho trải nghiệm này .",Positive,Negative,0.6798,SAI
+"lối đi trong vườn có nhiều viên gạch bong lên , trời tối rất dễ vấp ngã .",Negative,Negative,0.8752,ĐÚNG
+spa tự cộng thêm bước chăm sóc vào hóa đơn mà không hỏi ý kiến trước .,Negative,Positive,0.8241,SAI
+"vách kính tắm kín khít , sàn bên ngoài luôn khô sau khi sử dụng .",Positive,Negative,0.5374,SAI
+"chăn êm nệm mịn , nằm xuống là ngủ ngay một giấc sâu tới sáng .",Positive,Positive,0.8568,ĐÚNG
+khach san chap nhan thanh toan bang ca tien mat va the,Positive,Negative,0.9281,SAI
+thái độ phục vụ của toàn thể nhân viên đạt điểm tối đa chuyên nghiệp .,Positive,Negative,0.8712,SAI
+be boi man sach se khong co mui clo,Positive,Positive,0.8814,ĐÚNG
+"giá niêm yết trên website trùng với số tiền thanh toán , không có khoản bất ngờ .",Positive,Negative,0.9422,SAI
+bảo vệ nhiệt tình chỉ chỗ gửi xe và phụ mang vali khi thấy khách đi cùng trẻ nhỏ .,Positive,Positive,0.8926,ĐÚNG
+khach san khong co tra va ca phe mien phi nhu cam ket,Negative,Negative,0.8896,ĐÚNG
+không gian tổng thể đẹp y hệt như những bức ảnh quảng cáo .,Positive,Positive,0.7535,ĐÚNG
+quần áo trắng bị lem màu sau khi sử dụng dịch vụ giặt chung .,Negative,Positive,0.7742,SAI
+"phòng thực tế y như trên hình , không bị ảo .",Positive,Negative,0.9543,SAI
+bon tam bi bong troc men nhin nhếch nhác,Negative,Negative,0.8735,ĐÚNG
+"thực đơn chỉ có tên món mà không ghi nguyên liệu , gọi nhầm món rất dễ .",Negative,Negative,0.8181,ĐÚNG
+ho tro gui hanh ly mien phi trong luc chung toi di choi,Positive,Positive,0.6626,ĐÚNG
+"chăn ấm nệm êm , đem lại giấc ngủ sâu sau ngày dài di chuyển .",Positive,Positive,0.8497,ĐÚNG
+phong sach se khong co mui hôi hay mui am mốc,Positive,Negative,0.9353,SAI
+"hanh lang sach, khong chan loi di; trai cay o quay an sang luon tuoi.",Positive,Positive,0.6979,ĐÚNG
+đến sớm hơn dự kiến nhưng quầy lễ tân vẫn hỗ trợ gửi hành lý rất chu đáo .,Positive,Negative,0.5721,SAI
